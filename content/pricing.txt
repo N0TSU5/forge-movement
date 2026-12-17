@@ -26,7 +26,7 @@ group: Start here
 label: Introduction · new clients only
 name: Forge 20
 link: https://momence.com/Forge-Movement/membership/Forge-20/951278
-price: £39
+price: £35
 featured: yes
 ---
 Any 3 classes, valid for 20 days.
@@ -34,14 +34,14 @@ Any 3 classes, valid for 20 days.
 group: Start here
 label: Drop in
 name: Apparatus class
-price: £25
+price: £20
 ---
 A single Reformer or Contrast class.
 ===
 group: Start here
 label: Drop in
 name: Mat class
-price: £18
+price: £15
 ---
 A single mat-based class.
 ===
@@ -49,11 +49,11 @@ group: Memberships
 label: Core membership
 name: Forge 8
 link: https://momence.com/Forge-Movement/membership/Forge-8/958906
-price: £170
+price: £120
 per: / month
 featured: yes
 ---
-8 classes per month, any class type.
+8 classes per month, any class type, at £15 each. Cancel anytime.
 - Freedom to mix apparatus and mat sessions.
 - 20% off additional classes after using all eight credits*
 - Advance booking privileges.
@@ -65,10 +65,10 @@ group: Memberships
 label: Premium tier
 name: Forge Unlimited
 link: https://momence.com/Forge-Movement/membership/Forge-Unlimited/951315
-price: £290
+price: £200
 per: / month
 ---
-Unlimited eligible group classes.
+Unlimited eligible group classes. Cancel anytime.
 - Full access to apparatus and mat-based classes.
 - Priority booking.
 - Fair-use booking and cancellation policy.
@@ -81,42 +81,73 @@ group: Memberships
 label: Founders · first 20 members only
 name: Forge Founders
 link: https://momence.com/Forge-Movement/membership/Forge-Founders/961710
-price: £200
+price: £150
+per: / month
 ---
-A founding membership for our first 20 members.
+A founding membership for our first 20 members. Minimum 3 months.
 - Free use of Open Gym sessions at CrossFit Digbeth (terms apply).
 ===
 group: Class packs
 label: Mat classes
 name: 5 class pack
 link: https://momence.com/Forge-Movement/membership/5-Mat-Classes-Package/960159
-price: £80
+price: £60
 ---
-Valid for 3 months.
+£12 per class, valid for 2 months.
 ===
 group: Class packs
 label: Mat classes
 name: 10 class pack
 link: https://momence.com/Forge-Movement/membership/10-Mat-Classes-Package/958944
-price: £150
+price: £100
 ---
-Valid for 4 months.
+£10 per class, valid for 3 months.
 ===
 group: Class packs
 label: Apparatus classes
 name: 5 class pack
 link: https://momence.com/Forge-Movement/membership/5-Apparatus-Classes-Package/960192
-price: £110
+price: £90
 ---
-Valid for 3 months.
+£18 per class, valid for 2 months.
 ===
 group: Class packs
 label: Apparatus classes
 name: 10 class pack
 link: https://momence.com/Forge-Movement/membership/10-Apparatus-Classes-Package/960158
-price: £210
+price: £160
 ---
-Valid for 4 months.
+£16 per class, valid for 3 months.
+===
+group: Private sessions
+label: Private · 1 person
+name: 1:1 sessions
+price: £270
+per: / 6 sessions
+---
+Six one-hour personalised sessions at £45 per hour, per person.
+
+*A great way to get familiar with the movement and apparatus, support rehabilitation, or just have a great time with your besties.*
+===
+group: Private sessions
+label: Semi-private · 2 people
+name: 2:1 sessions
+price: £420
+per: / 6 sessions
+---
+Six one-hour personalised sessions at £35 per hour, per person.
+
+*A great way to get familiar with the movement and apparatus, support rehabilitation, or just have a great time with your besties.*
+===
+group: Private sessions
+label: Small group · 3 people
+name: 3:1 sessions
+price: £450
+per: / 6 sessions
+---
+Six one-hour personalised sessions at £25 per hour, per person.
+
+*A great way to get familiar with the movement and apparatus, support rehabilitation, or just have a great time with your besties.*
 ===
 group: CFD & Optilift members
 label: Add-on · any class
