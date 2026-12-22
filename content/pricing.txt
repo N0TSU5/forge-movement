@@ -24,12 +24,12 @@ Simple options, whether you're dropping in or making Forge part of your week. Ev
 ===
 group: Start here
 label: Introduction · new clients only
-name: Forge 20
+name: Forge 30
 link: https://momence.com/Forge-Movement/membership/Forge-20/951278
 price: £35
 featured: yes
 ---
-Any 3 classes, valid for 20 days.
+Any 3 classes, valid for 30 days.
 ===
 group: Start here
 label: Drop in
