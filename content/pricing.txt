@@ -34,14 +34,14 @@ Any 3 classes, valid for 30 days.
 group: Start here
 label: Drop in
 name: Apparatus class
-price: £20
+price: £25
 ---
 A single Reformer or Contrast class.
 ===
 group: Start here
 label: Drop in
 name: Mat class
-price: £15
+price: £18
 ---
 A single mat-based class.
 ===
